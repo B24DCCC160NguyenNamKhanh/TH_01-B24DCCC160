@@ -5,6 +5,7 @@ import CartApp from "./giohang";
 import PostApp from "./post";
 import Quizz from "./quizz";
 
+//TH-01
 //b1
 function CounterDisplay({ value }) {
   return <h2>Giá trị hiện tại: {value}</h2>;
